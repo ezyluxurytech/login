@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(229, 224, 217);
+}
+
+.login-box{
+    background:rgba(255, 255, 255, 0.486);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,  0, 0, 0.4);
+    width: 320px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(93, 91, 91);
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0px;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-size: 14px;
+
+}
+ input[type="checkbox"]{
+    width: 20px;
+    height: 15px;
+    accent-color: #4caf50;
+    cursor: pointer;
+    
+
+ }
+
+ p{
+    font-size: 12px;
+ }
+
+ button{
+    width: 100%;
+    padding: 12px;
+    background: rgb(93, 91, 91);
+    color:white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+ }
+
+ button:hover{
+    background:rgb(151, 144, 144);
+ }
+
+
+
+
